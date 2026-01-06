@@ -11,7 +11,7 @@ This project is a cloud-based data processing service using **PySpark** on **Goo
   - KMeans Clustering
   - Logistic Regression
   - FP-Growth (frequent itemsets extraction)
-- **Performance Testing**: Test KMeans performance with different cores (1, 2, 4, 8) and calculate **Speedup** and **Efficiency**.
+- **Performance Testing**: Test KMeans performance with different nodes (1, 2, 4, 8) and calculate **Speedup** and **Efficiency**.
 - **Cloud Storage**: Save all results directly to Google Drive.
 
 ## Requirements
@@ -31,4 +31,5 @@ This project is a cloud-based data processing service using **PySpark** on **Goo
 ## Notes
 - The project works best with large datasets to test Spark’s distributed processing.
 - Supports most common file types and results can be viewed directly in Colab or downloaded from Drive.
+
 
